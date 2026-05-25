@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "جلسة مذاكرة الليلة",
+    "description": "مذاكرة جماعية في Data Structures وAlgorithms",
+    "date": "2026-05-23",
+    "time": "21:00",
+    "type": "study",
+    "live": true,
+    "icon": "📚"
+  },
+  {
+    "id": 2,
+    "title": "AI Workshop",
+    "description": "ورشة عمل في Machine Learning مع تطبيقات عملية",
+    "date": "2026-05-25",
+    "time": "19:00",
+    "type": "workshop",
+    "live": false,
+    "icon": "🤖"
+  },
+  {
+    "id": 3,
+    "title": "Problem Solving Contest",
+    "description": "مسابقة حل مسائل Codeforces مع جوائز",
+    "date": "2026-05-27",
+    "time": "20:00",
+    "type": "contest",
+    "live": false,
+    "icon": "⚔️"
+  },
+  {
+    "id": 4,
+    "title": "Career Talk",
+    "description": "محاضرة عن فرص العمل والتدريب في شركات مصرية وعالمية",
+    "date": "2026-05-30",
+    "time": "18:00",
+    "type": "career",
+    "live": false,
+    "icon": "💼"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Development",
+    "icon": "🎨",
+    "color": "#5865F2",
+    "skills": ["HTML & CSS", "JavaScript", "React.js", "Tailwind CSS", "Next.js"],
+    "members": 34,
+    "level": "Beginner → Pro"
+  },
+  {
+    "id": 2,
+    "title": "Backend Development",
+    "icon": "⚙️",
+    "color": "#00D4FF",
+    "skills": ["Python & Flask", "Node.js", "Databases", "REST APIs", "Docker"],
+    "members": 28,
+    "level": "Intermediate"
+  },
+  {
+    "id": 3,
+    "title": "Artificial Intelligence",
+    "icon": "🤖",
+    "color": "#FF6B6B",
+    "skills": ["Python", "NumPy & Pandas", "Machine Learning", "Deep Learning", "LLMs"],
+    "members": 47,
+    "level": "Beginner → Advanced"
+  },
+  {
+    "id": 4,
+    "title": "Cyber Security",
+    "icon": "🛡️",
+    "color": "#FFD700",
+    "skills": ["Networking Basics", "Linux", "CTF Challenges", "Penetration Testing", "OSCP"],
+    "members": 22,
+    "level": "Beginner → Expert"
+  },
+  {
+    "id": 5,
+    "title": "Flutter & Mobile",
+    "icon": "📱",
+    "color": "#54C9FF",
+    "skills": ["Dart Language", "Flutter Widgets", "State Management", "Firebase", "App Publishing"],
+    "members": 16,
+    "level": "Beginner → Pro"
+  },
+  {
+    "id": 6,
+    "title": "Problem Solving",
+    "icon": "⚔️",
+    "color": "#A855F7",
+    "skills": ["C++ Basics", "Data Structures", "Algorithms", "Codeforces", "ICPC Prep"],
+    "members": 41,
+    "level": "Beginner → ICPC"
+  },
+  {
+    "id": 7,
+    "title": "Freelancing",
+    "icon": "💰",
+    "color": "#22C55E",
+    "skills": ["Portfolio Building", "Upwork & Fiverr", "Client Management", "Pricing", "Remote Work"],
+    "members": 19,
+    "level": "Practical Skills"
+  }
+]

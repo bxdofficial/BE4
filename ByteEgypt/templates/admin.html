@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — ByteEgypt</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Cairo', sans-serif; background: #0B0F19; color: #E8EAED; direction: rtl; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+    .admin-box { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 48px 40px; max-width: 520px; width: 100%; text-align: center; }
+    .admin-logo { font-size: 28px; font-weight: 900; background: linear-gradient(135deg, #5865F2, #00D4FF); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 8px; }
+    .admin-title { font-size: 20px; font-weight: 700; margin-bottom: 32px; color: #9BA1B0; }
+    .admin-card { background: rgba(88,101,242,0.08); border: 1px solid rgba(88,101,242,0.2); border-radius: 14px; padding: 20px; margin-bottom: 16px; text-align: right; }
+    .admin-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: #5865F2; }
+    .admin-card p { font-size: 13px; color: #9BA1B0; }
+    .coming-badge { display: inline-block; background: rgba(255,107,107,0.15); border: 1px solid rgba(255,107,107,0.3); color: #FF6B6B; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 50px; margin-top: 8px; }
+    .back-btn { display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; padding: 12px 24px; border-radius: 10px; background: linear-gradient(135deg, #5865F2, #4752c4); color: white; font-size: 14px; font-weight: 700; text-decoration: none; transition: all 0.3s; }
+    .back-btn:hover { transform: translateY(-2px); box-shadow: 0 0 20px rgba(88,101,242,0.4); }
+  </style>
+</head>
+<body>
+  <div class="admin-box">
+    <div class="admin-logo">⚡ ByteEgypt</div>
+    <div class="admin-title">لوحة التحكم</div>
+    <div class="admin-card">
+      <h3>📊 Analytics</h3>
+      <p>متابعة الزيارات وتحليل البيانات</p>
+      <span class="coming-badge">قريباً</span>
+    </div>
+    <div class="admin-card">
+      <h3>📅 إدارة الفعاليات</h3>
+      <p>إضافة وتعديل الفعاليات القادمة</p>
+      <span class="coming-badge">قريباً</span>
+    </div>
+    <div class="admin-card">
+      <h3>📢 نظام الإشعارات</h3>
+      <p>إرسال إشعارات للأعضاء</p>
+      <span class="coming-badge">قريباً</span>
+    </div>
+    <div class="admin-card">
+      <h3>👥 إدارة الأعضاء</h3>
+      <p>عرض وإدارة قائمة الأعضاء المسجلين</p>
+      <span class="coming-badge">قريباً</span>
+    </div>
+    <a href="/" class="back-btn">← العودة للصفحة الرئيسية</a>
+  </div>
+</body>
+</html>

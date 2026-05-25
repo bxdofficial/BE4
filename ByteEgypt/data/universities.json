@@ -1,0 +1,14 @@
+[
+  {"name": "جامعة القاهرة — كلية الحاسبات", "short": "CU", "members": 38},
+  {"name": "جامعة عين شمس — حاسبات", "short": "ASU", "members": 29},
+  {"name": "جامعة الإسكندرية — حاسبات", "short": "ALEXU", "members": 22},
+  {"name": "جامعة المنصورة — حاسبات", "short": "MU", "members": 18},
+  {"name": "جامعة حلوان — حاسبات", "short": "HU", "members": 15},
+  {"name": "جامعة طنطا — حاسبات", "short": "TU", "members": 12},
+  {"name": "جامعة أسيوط — حاسبات", "short": "AU", "members": 10},
+  {"name": "جامعة الزقازيق — حاسبات", "short": "ZU", "members": 9},
+  {"name": "جامعة بنها — حاسبات", "short": "BU", "members": 8},
+  {"name": "جامعة سوهاج — حاسبات", "short": "SU", "members": 6},
+  {"name": "جامعة الفيوم — حاسبات", "short": "FU", "members": 5},
+  {"name": "جامعة قناة السويس — حاسبات", "short": "SCU", "members": 7}
+]
